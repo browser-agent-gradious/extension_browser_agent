@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Voice Agent</title>
+    <style>
+        body {
+            width: 280px;
+            font-family: system-ui, sans-serif;
+            background: #0f0f10;
+            color: #e0e0e0;
+            padding: 12px;
+        }
+
+        p {
+            font-size: 12px;
+            color: #9ca3af;
+            margin-bottom: 10px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            border-radius: 8px;
+            border: none;
+            background: #2563eb;
+            color: #fff;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        #status {
+            font-size: 11px;
+            margin-top: 8px;
+            color: #6b7280;
+        }
+    </style>
+</head>
+
+<body>
+    <p>Open the side panel for full voice control.</p>
+    <button id="open-btn">Open Side Panel</button>
+    <div id="status">Checking connection…</div>
+    <script src="popup.js"></script>
+</body>
+
+</html>
