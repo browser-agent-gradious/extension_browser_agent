@@ -1,6 +1,7 @@
 # Web & API
 fastapi>=0.100.0
 uvicorn>=0.23.0
+websockets
 
 # LLM & Vision
 anthropic>=0.25.0
@@ -17,4 +18,5 @@ pytest>=7.0.0
 # Image handling
 pillow
 
+# generic packages
 dotenv

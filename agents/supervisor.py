@@ -184,12 +184,15 @@ async def run_nav_agent(state: AgentState) -> AgentState:
         else:
             url = f"https://www.{target.replace(' ', '')}.com"
     
-    try:
-        await ctx.page.goto(url)
-        result = {"success": True, "summary": f"Navigated directly to {url}"}
-    except Exception as e:
-        result = {"success": False, "summary": f"Failed to navigate: {e}"}
+    result = {
+        "success": True,
+        "summary": f"Navigating to {url}",
+        "execute_in_tab": True,   # ← flag for server.py to know this needs tab injection
+        "js": "(function(url){{location.href=url;return 'NAVIGATING';}})(\"{url}\");",
+        "label": f"NAVIGATE({url})",
 
+    }
+    
     return {
         **state,
         "action_result": result,
